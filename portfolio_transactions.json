@@ -4531,6 +4531,17 @@
       "newAmount": 65725,
       "difference": 100,
       "currency": "EUR"
+    },
+    {
+      "timestamp": "2026-12-01T14:22:30.905Z",
+      "ticker": "SGOV",
+      "type": "portfolio_holding",
+      "action": "sell",
+      "amount": 9,
+      "oldAmount": 161.3391,
+      "newAmount": 152.3391,
+      "difference": -9,
+      "currency": "units"
     }
   ]
 }
