@@ -1,10 +1,10 @@
 {
-  "originalEuroInvestment": 65725,
+  "originalEuroInvestment": 65975,
   "initialInvestments": {
     "VOO": 8730,
     "NANC": 7228,
-    "IAU": 18336,
-    "SGOV": 14374,
+    "IAU": 18708,
+    "SGOV": 14274,
     "BINANCE:BTCUSDT": 12886,
     "IWDE": 5357,
     "RLX": 6370,
@@ -17,8 +17,8 @@
   "initialEuroInvestments": {
     "VOO": 7621,
     "NANC": 6280,
-    "IAU": 15945,
-    "SGOV": 12923,
+    "IAU": 16287,
+    "SGOV": 12831,
     "BINANCE:BTCUSDT": 11360,
     "IWDE": 4608,
     "RLX": 5421,
@@ -31,8 +31,8 @@
   "currentPortfolio": {
     "VOO": 14.7804,
     "NANC": 168.6732,
-    "IAU": 246.7806,
-    "SGOV": 152.3391,
+    "IAU": 252.1518,
+    "SGOV": 151.3391,
     "BINANCE:BTCUSDT": 0.19202844,
     "IWDE": 44.0494,
     "RLX": 1,
