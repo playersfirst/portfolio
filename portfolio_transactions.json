@@ -4542,6 +4542,83 @@
       "newAmount": 152.3391,
       "difference": -9,
       "currency": "units"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "IAU",
+      "type": "initial_investment",
+      "action": "increase",
+      "amount": 372,
+      "oldAmount": 18336,
+      "newAmount": 18708,
+      "difference": 372,
+      "currency": "USD"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "SGOV",
+      "type": "initial_investment",
+      "action": "decrease",
+      "amount": 100,
+      "oldAmount": 14374,
+      "newAmount": 14274,
+      "difference": -100,
+      "currency": "USD"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "IAU",
+      "type": "initial_euro_investment",
+      "action": "increase",
+      "amount": 342,
+      "oldAmount": 15945,
+      "newAmount": 16287,
+      "difference": 342,
+      "currency": "EUR"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "SGOV",
+      "type": "initial_euro_investment",
+      "action": "decrease",
+      "amount": 92,
+      "oldAmount": 12923,
+      "newAmount": 12831,
+      "difference": -92,
+      "currency": "EUR"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "IAU",
+      "type": "portfolio_holding",
+      "action": "buy",
+      "amount": 5.371200000000016,
+      "oldAmount": 246.7806,
+      "newAmount": 252.1518,
+      "difference": 5.371200000000016,
+      "currency": "units"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "SGOV",
+      "type": "portfolio_holding",
+      "action": "sell",
+      "amount": 1,
+      "oldAmount": 152.3391,
+      "newAmount": 151.3391,
+      "difference": -1,
+      "currency": "units"
+    },
+    {
+      "timestamp": "2026-12-01T14:58:32.692Z",
+      "ticker": "EURO_INVESTMENT",
+      "type": "original_euro_investment",
+      "action": "increase",
+      "amount": 250,
+      "oldAmount": 65725,
+      "newAmount": 65975,
+      "difference": 250,
+      "currency": "EUR"
     }
   ]
 }
