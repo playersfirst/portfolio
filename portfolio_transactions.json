@@ -4663,6 +4663,50 @@
       "newAmount": 66075,
       "difference": 100,
       "currency": "EUR"
+    },
+    {
+      "timestamp": "2026-12-05T01:07:18.950Z",
+      "ticker": "BINANCE:BTCUSDT",
+      "type": "initial_investment",
+      "action": "increase",
+      "amount": 563,
+      "oldAmount": 12994,
+      "newAmount": 13557,
+      "difference": 563,
+      "currency": "USD"
+    },
+    {
+      "timestamp": "2026-12-05T01:07:18.950Z",
+      "ticker": "BINANCE:BTCUSDT",
+      "type": "initial_euro_investment",
+      "action": "increase",
+      "amount": 520,
+      "oldAmount": 11460,
+      "newAmount": 11980,
+      "difference": 520,
+      "currency": "EUR"
+    },
+    {
+      "timestamp": "2026-12-05T01:07:18.950Z",
+      "ticker": "BINANCE:BTCUSDT",
+      "type": "portfolio_holding",
+      "action": "buy",
+      "amount": 0.012669629999999987,
+      "oldAmount": 0.1940735,
+      "newAmount": 0.20674313,
+      "difference": 0.012669629999999987,
+      "currency": "units"
+    },
+    {
+      "timestamp": "2026-12-05T01:07:18.950Z",
+      "ticker": "EURO_INVESTMENT",
+      "type": "original_euro_investment",
+      "action": "increase",
+      "amount": 520,
+      "oldAmount": 66075,
+      "newAmount": 66595,
+      "difference": 520,
+      "currency": "EUR"
     }
   ]
 }
