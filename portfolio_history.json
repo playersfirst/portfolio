@@ -17413,6 +17413,35 @@
           "value_eur": 8434.34
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "assets": {
+        "EQY": {
+          "value_usd": 22657.37,
+          "value_eur": 21226.73
+        },
+        "BINANCE:BTCUSDT": {
+          "value_usd": 9319.57,
+          "value_eur": 8731.11
+        },
+        "SGOV": {
+          "value_usd": 15256.17,
+          "value_eur": 14292.86
+        },
+        "RLX": {
+          "value_usd": 6653.09,
+          "value_eur": 6233.0
+        },
+        "IAU": {
+          "value_usd": 17330.39,
+          "value_eur": 16236.11
+        },
+        "OTR": {
+          "value_usd": 677.38,
+          "value_eur": 634.61
+        }
+      }
     }
   ]
 }
